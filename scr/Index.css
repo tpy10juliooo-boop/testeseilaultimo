@@ -1,0 +1,99 @@
+body {
+    color: white;
+    background: linear-gradient(to left, #B3001B, #800020, #101010);
+}
+
+h1 {
+    padding: 16px;
+    color: rgb(#FFFFFF);
+    height: 50px;
+    font-family: cursive2;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 10px #ffffff,
+        0 0 20px #ffffff,
+        0 0 40px #ffffff;
+
+
+}
+
+
+
+.galeria img {
+    height: 60px;
+    border-radius: 12px 28px;
+    border: 5px solid rgb(255, 255, 255);
+    box-shadow:
+    0 0 5px #ffffff,
+    0 0 10px #FF1E1E,
+    0 0 20px #ffffff,
+    0 0 40px #ffffff;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+h2 {
+    font-family: RobotoSlab;
+    color: rgb(255, 255, 255);
+    max-width: 600px;
+    margin: auto;
+}
+
+main {
+    font-family: RobotoSlab;
+    color: aliceblue
+}
+
+@import url(EduNSWACTCursive-Regular.ttf);
+
+@font-face {
+    font-family: cursive2;
+    src: url(EduNSWACTCursive-Regular.ttf)
+}
+
+@font-face {
+    font-family: RobotoSlab;
+    src: url(RobotoSlab-VariableFont_wght.ttf);
+}
+
+.hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* não interfere no site */
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  top: -10px;
+  color: #fffefe;
+  opacity: 0.4; /* mais transparente */
+  font-size: 14px;
+  animation: cair linear forwards;
+}
+
+@keyframes cair {
+  0% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  80% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0; /* desaparece no final */
+  }
+}

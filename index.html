@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thomas</title>
+    <link rel="stylesheet" href="./scr/Index.css">
+</head>
+
+<body>
+    <script>
+function criarCoracao() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = "4s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 4000);
+}
+
+setInterval(criarCoracao, 500);
+</script><script>
+function criarCoracao() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = "4s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 4000);
+}
+
+setInterval(criarCoracao, 500);
+</script>
+<style>
+    .heart {
+  position: fixed;
+  top: -20px;
+  color: red;
+  font-size: 20px;
+  animation: cair linear forwards;
+}
+
+@keyframes cair {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+</style>
+    <header>
+        <h1>
+            Thomas Cruz
+        </h1>
+    </header>
+    <main>
+        <section>
+            <h2>Sobre Thomas</h2>
+            <div style="max-width: 600px; margin: auto; padding: 16px;  line-height: 1.6;">
+
+                <p>
+                    Thomas Cruz é um menino encantador, cheio de alegria e personalidade.
+                    Nascido em São Paulo/SP, na Casa de Parto Casa Ângela, ele chegou ao mundo trazendo amor e
+                    felicidade para
+                    toda a família.
+                </p>
+
+                <p>
+                    Hoje, com 2 anos e 5 meses, Thomas já demonstra um espírito curioso, divertido e cheio de energia.
+                </p>
+
+                <p>
+                    Ele é apaixonado por super-heróis, especialmente o incrível Homem-Aranha e o poderoso Hulk, que
+                    fazem parte
+                    das suas brincadeiras e imaginação.
+                    Além disso, Thomas ama dinossauros e se encanta com tudo relacionado a essas criaturas fascinantes.
+                </p>
+
+                <p>
+                    Na hora de comer, seus favoritos são morango e batata frita, e ele não dispensa um bom suco, que
+                    sempre
+                    acompanha seus momentos de alegria.
+                    Ele também gosta muito de assistir seus vídeos preferidos, que garantem muitas risadas e diversão.
+                </p>
+
+                <p>
+                    Thomas é um menino adorável, simpático e cheio de carinho. Ele ama comemorar aniversários, festejar
+                    e estar
+                    rodeado pelas pessoas que ama.
+                </p>
+
+                <p">
+                    Sua alegria é contagiante, e cada dia ao seu lado é uma nova aventura cheia de descobertas, amor e
+                    momentos
+                    especiais.
+                    </p>
+
+                    <div class="hearts"></div>
+
+            </div>
+            <h3></h3>
+        </section>
+    </main>
+    <div class="galeria">
+        <img src="./scr/Thomas.png">
+        <img src="./scr/Thomas.png">
+        <img src="./scr/Thomas.png">
+        <img src="./scr/Thomas.png">
+    </div>
+</body>
+
+</html>
